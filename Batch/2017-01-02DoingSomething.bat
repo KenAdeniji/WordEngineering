@@ -1453,6 +1453,21 @@ http://www.nbcnews.com/politics/congress/rep-jimmy-gomez-resign-ethics-report-se
 
 http://www.cnbc.com/2026/11/27/hackers-breach-us-air-force-flagship-cloud-one-computing-platform.html?utm_source=firefox-newtab-en-us
 
+
+
+________________________________________
+2026-11-28T18:02:00
+From: Teyon AI contact@teyon.ai
+Sent: Saturday, November 28, 2026 09:49
+To: 
+Cc: 1d224dfab7383f9b91db9b91169e4a8b@job.craigslist.org <1d224dfab7383f9b91db9b91169e4a8b@job.craigslist.org>
+Subject: Re: MemSage Intern — Kehinde "Ken" Adewumi Adeniji
+ 
+Thank you for your interest in the Developer Relations & Technical GTM Intern (Potential Full-Time) — AI Infrastructure position at Teyon.ai. Unfortunately, we will not be moving forward with your application. We appreciate your time and interest in Teyon.ai.
+
+Regards,
+Teyon.ai
+
 2026-09-22T09:42:00
     info@fidelitybank.ng,
 	trueserve@fidelitybank.ng,

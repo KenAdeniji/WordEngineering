@@ -3854,17 +3854,15 @@ Biblical generation - 40 Biblical years
 > 2026-11-28T12:54:00 WordEngineering is an effort to use the Bible to
 > interpret the word of God.
 > <http://github.com/KenAdeniji/WordEngineering/blob/main/IIS/WordEngineering/WordUnion/GetAPage.html>
-> is an automated task which provides Bible versions verse occurrences,
-> spoken word reoccurrences, reference to Bible dictionary meanings and
+> is an automated task which queries Bible versions verse occurrences,
+> spoken word re-occurrences, reference to Bible dictionary meanings and
 > word translation, and AlphabetSequence, the novel solution of the
 > author, which determines an index and a corresponding scripture
 > reference.
 >
 > ###### 2026-11-28T00:00:00 Provide a Good Abstraction {#APIDesignForCpp_Qualities_ModelTheProblemDomain_ProvideAGoodAbstraction dated="2026-11-28T00:00:00"}
->
-> 2026-11-28T12:54:00
 
-(Martin Reddy, 2011-03-14).
+(Martin Reddy, 2011-02-18).
 
 ### 2026-03-14T02:28:00 [Country ministry](https://kenadeniji.github.io/Github/2026-07-24T1910AlphabetSequenceStub.html?word=Country%20ministry){dated="2026-10-21T04:30:00" contactid="1249" hiswordid="171754" dream="(Country ministry ... talent and theft). I wanted to grind Aunt Tutu Oloko. I feared Oscar would steal my passport. I asked my twin sibling what train station we are in on the eastern line. My twin sibling said Kings Cross train station." interpret="At the start of the day (2026-10-21 00:00:00 UTC), the timestamp is 1792540800."} {#CountryMinistry dated="2026-10-21T04:30:00" contactid="1249" hiswordid="171754" dream="(Country ministry ... talent and theft). I wanted to grind Aunt Tutu Oloko. I feared Oscar would steal my passport. I asked my twin sibling what train station we are in on the eastern line. My twin sibling said Kings Cross train station." interpret="At the start of the day (2026-10-21 00:00:00 UTC), the timestamp is 1792540800."}
 
@@ -14936,7 +14934,7 @@ WordEngineering
 95. [API Design for C++ Martin Reddy • 1st Edition: February 18, 2011
     (often listed as March 28, 2011 for print) • 2nd Edition: May 23,
     2024 (per Elsevier) W3C web page; Available from
-    <http://books.google.cz/books?id=IY29LylT85wC>]{#bibliographyReddyMartin20110314}
+    <http://books.google.cz/books?id=IY29LylT85wC>]{#bibliographyReddyMartin20110218}
 96. [The Staff Engineer\'s Path Tanya Reilly (September 20, 2022); W3C
     web page; Available from
     <http://noidea.dog>]{#bibliographyReillyTanya2022}
