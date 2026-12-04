@@ -1476,6 +1476,12 @@ http://www.nbcnews.com/video/shorts/semitruck-slides-gets-caught-in-gap-on-highw
 2026-11-30
 http://abcnews.com/GMA/Culture/newly-crowned-miss-universe-reflects-making-history-1st/story?id=138528070&utm_source=firefox-newtab-en-us
 
+2026-12-02T05:21:00
+http://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-first-global-defence-bank
+
+2026-12-03T03:38:00
+http://www.nbcnews.com/world/europe/rare-move-norway-ousts-nobel-peace-prize-chair-rcna612559?utm_source=firefox-newtab-en-us
+
 2026-09-22T09:42:00
     info@fidelitybank.ng,
 	trueserve@fidelitybank.ng,
