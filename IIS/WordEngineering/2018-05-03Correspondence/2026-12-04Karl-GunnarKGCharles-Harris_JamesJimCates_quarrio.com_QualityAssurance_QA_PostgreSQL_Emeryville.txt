@@ -8,7 +8,7 @@ Black-box testing versus (VS) white-box testing.
 Safeguard against a single point of failure.
 Stress testing.
 Prepare and execute a maintenance plan during non-peak periods.
-Ensure fallbacks from failures by duplicating resources via clustered servers or replication.
+Ensure fallback from failures by duplicating resources via clustered servers or replication.
 Cloud and remote backup.
 Create and keep up-to-date Data Definition Language (DDL), Data Manipulation Language (DML) script.
 Use automation and testing tools like Selenium.
