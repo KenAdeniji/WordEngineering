@@ -150,3 +150,6 @@ git add   "IIS/WordEngineering/JavaScript/DocumentObjectModelDOM/2026-06-05T1201
 
 git add "IIS/WordEngineering/2018-05-03Correspondence/2026-12-03President Donald Trump noreply@contact.whitehouse.gov_-_Thank you for taking the time to share your views on religious freedom.txt"
 git add SQLScript/2026-11-25Exact_View_Percentage.sql
+
+git add IIS/WordEngineering/2018-05-03Correspondence/2026-12-04Karl-GunnarKGCharles-Harris_JamesJimCates_quarrio.com_QualityAssurance_QA_PostgreSQL_Emeryville.txt
+git add "IIS/WordEngineering/2018-05-03Correspondence/2026-12-04Makan.Talayeh@acgov.org_-_I will like a system, that work for me ... not necessarily people.txt"
