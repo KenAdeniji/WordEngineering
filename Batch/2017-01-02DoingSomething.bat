@@ -1482,6 +1482,15 @@ http://www.aljazeera.com/news/2026/11/30/nine-nations-sign-charter-for-worlds-fi
 2026-12-03T03:38:00
 http://www.nbcnews.com/world/europe/rare-move-norway-ousts-nobel-peace-prize-chair-rcna612559?utm_source=firefox-newtab-en-us
 
+Karl-Gunnar (KG) Charles-Harris
+Mobile phone	(510) 798-4145
+Company	quarrio.com
+Work e-mail	kgch@quarrio.com
+Work address	Oakland, California (CA), United States of America (USA)
+Other e-mail	sales@quarrio.com
+Website	http://www.craigslist.org/view/d/emeryville-sr-software-engineer/uLb6YtkGq9WaXyFuSpZyN
+2026-12-06T06:50:00 You must become ... adequate use ... of yourself. Genesis 22. Akedah. The Binding of Isaac.
+
 2026-09-22T09:42:00
     info@fidelitybank.ng,
 	trueserve@fidelitybank.ng,
