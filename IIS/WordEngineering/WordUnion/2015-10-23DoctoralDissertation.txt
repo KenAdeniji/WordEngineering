@@ -3955,52 +3955,150 @@ Biblical generation - 40 Biblical years
 | Metric of       | Specification   | Scripture       | Commentary      |
 | Measurement     |                 | Reference       |                 |
 +=================+=================+=================+=================+
-| Percentage      |   Datetime      | Genesis 23,     | 2026            |
-|                 | Word            | Revelation      | -10-02T12:51:00 |
-|                 |                 | 18:13, Mark     | From money to   |
-|                 |                 | 8:36-37,        | soul.           |
-|                 |                 | Matthew 16:26   |                 |
-|                 |                 |                 |                 |
-|                 |                 |                 |                 |
-|                 |                 |                 |                 |
-|                 |                 |                 |                 |
-|                 |      Commentary |                 |                 |
-|                 |   --            |                 |                 |
-|                 | ---------- ---- |                 |                 |
-|                 | --------------- |                 |                 |
-|                 | --------------- |                 |                 |
-|                 | --------------- |                 |                 |
-|                 | --------------- |                 |                 |
-|                 | --------------- |                 |                 |
-|                 | --------------- |                 |                 |
-|                 | --------------- |                 |                 |
-|                 | --------------- |                 |                 |
-|                 |  -------------- |                 |                 |
-|                 | --------------- |                 |                 |
-|                 |                 |                 |                 |
-|                 | 2004-07-11   Th |                 |                 |
-|                 | e financial sto |                 |                 |
-|                 | ck market has m |                 |                 |
-|                 | ade a concerted |                 |                 |
-|                 |  effort to keep |                 |                 |
-|                 |  the British po |                 |                 |
-|                 | und from rising |                 |                 |
-|                 |  beyond forty-f |                 |                 |
-|                 | ive percent 45% |                 |                 |
-|                 |    Epoch timest |                 |                 |
-|                 | amp: 1089504000 |                 |                 |
-|                 |                 |                 |                 |
-|                 | 2005-01-08   Pr |                 |                 |
-|                 | ince ninety sev |                 |                 |
-|                 | en percent.     |                 |                 |
-|                 |                 |                 |                 |
-|                 |                 |                 |                 |
-|                 |                 |                 |                 |
-|                 |                 |                 |                 |
-|                 |                 |                 |                 |
-|                 |                 |                 |                 |
-|                 |    Ejaculation  |                 |                 |
-|                 | while sleeping. |                 |                 |
+| Percentage      | <table>         | Genesis 23,     | 2026            |
+|                 | <colgroup>      | Revelation      | -10-02T12:51:00 |
+|                 | <col            | 18:13, Mark     | From money to   |
+|                 | style=          | 8:36-37,        | soul.           |
+|                 | "width: 33%" /> | Matthew 16:26   |                 |
+|                 | <col            |                 |                 |
+|                 | style=          |                 |                 |
+|                 | "width: 33%" /> |                 |                 |
+|                 | <col            |                 |                 |
+|                 | style=          |                 |                 |
+|                 | "width: 33%" /> |                 |                 |
+|                 | </colgroup>     |                 |                 |
+|                 | <thead>         |                 |                 |
+|                 | <tr>            |                 |                 |
+|                 | <t              |                 |                 |
+|                 | h>Datetime</th> |                 |                 |
+|                 | <th>Word</th>   |                 |                 |
+|                 | <th>            |                 |                 |
+|                 | Commentary</th> |                 |                 |
+|                 | </tr>           |                 |                 |
+|                 | </thead>        |                 |                 |
+|                 | <tbody>         |                 |                 |
+|                 | <tr>            |                 |                 |
+|                 | <td>            |                 |                 |
+|                 | 2004-07-11</td> |                 |                 |
+|                 | <td>The         |                 |                 |
+|                 | financial       |                 |                 |
+|                 | stock market    |                 |                 |
+|                 | has made a      |                 |                 |
+|                 | concerted       |                 |                 |
+|                 | effort to       |                 |                 |
+|                 | keep the        |                 |                 |
+|                 | British pound   |                 |                 |
+|                 | from rising     |                 |                 |
+|                 | beyond          |                 |                 |
+|                 | forty-five      |                 |                 |
+|                 | percent         |                 |                 |
+|                 | 45%</td>        |                 |                 |
+|                 | <td>Epoch       |                 |                 |
+|                 | timestamp:      |                 |                 |
+|                 | 1               |                 |                 |
+|                 | 089504000<br /> |                 |                 |
+|                 | 2026            |                 |                 |
+|                 | -12-06T03:46:00 |                 |                 |
+|                 | I am at a       |                 |                 |
+|                 | church, and a   |                 |                 |
+|                 | woman is        |                 |                 |
+|                 | preaching. I    |                 |                 |
+|                 | inquired        |                 |                 |
+|                 | about the       |                 |                 |
+|                 | birthday of a   |                 |                 |
+|                 | child, and it   |                 |                 |
+|                 | is 07-01,       |                 |                 |
+|                 | July 1, and     |                 |                 |
+|                 | today is        |                 |                 |
+|                 | 07-07, July     |                 |                 |
+|                 | 7. This         |                 |                 |
+|                 | female          |                 |                 |
+|                 | preacher, and   |                 |                 |
+|                 | a man in a      |                 |                 |
+|                 | suit, later     |                 |                 |
+|                 | sat to the      |                 |                 |
+|                 | north-east.     |                 |                 |
+|                 | <ul>            |                 |                 |
+|                 | <li>2014-09-25  |                 |                 |
+|                 | ...             |                 |                 |
+|                 | 2026            |                 |                 |
+|                 | -12-06T03:46:00 |                 |                 |
+|                 | = 4455 days     |                 |                 |
+|                 | (12 biblical    |                 |                 |
+|                 | years, 4        |                 |                 |
+|                 | biblical        |                 |                 |
+|                 | months, 15      |                 |                 |
+|                 | days) (12       |                 |                 |
+|                 | years, 2        |                 |                 |
+|                 | months, 1       |                 |                 |
+|                 | week, 4         |                 |                 |
+|                 | days)</li>      |                 |                 |
+|                 | <li>2004-07-11  |                 |                 |
+|                 | ...             |                 |                 |
+|                 | 2026            |                 |                 |
+|                 | -12-06T03:46:00 |                 |                 |
+|                 | = 8183 days     |                 |                 |
+|                 | (22 biblical    |                 |                 |
+|                 | years, 8        |                 |                 |
+|                 | biblical        |                 |                 |
+|                 | months, 23      |                 |                 |
+|                 | days) (22       |                 |                 |
+|                 | years, 4        |                 |                 |
+|                 | months, 3       |                 |                 |
+|                 | weeks, 3        |                 |                 |
+|                 | days)</li>      |                 |                 |
+|                 | <li>2004-07-11  |                 |                 |
+|                 | ...             |                 |                 |
+|                 | 2030-07-07 =    |                 |                 |
+|                 | 9492 days (26   |                 |                 |
+|                 | biblical        |                 |                 |
+|                 | years, 4        |                 |                 |
+|                 | biblical        |                 |                 |
+|                 | months, 12      |                 |                 |
+|                 | days) (25       |                 |                 |
+|                 | years, 11       |                 |                 |
+|                 | months, 3       |                 |                 |
+|                 | weeks, 4        |                 |                 |
+|                 | days)</li>      |                 |                 |
+|                 | <li>2014-09-25  |                 |                 |
+|                 | ...             |                 |                 |
+|                 | 2026            |                 |                 |
+|                 | -12-06T03:46:00 |                 |                 |
+|                 | ...             |                 |                 |
+|                 | 2030-07-07 =    |                 |                 |
+|                 | 77.290076335877 |                 |                 |
+|                 | (Matthew        |                 |                 |
+|                 | 25:30,          |                 |                 |
+|                 | Zechariah 8,    |                 |                 |
+|                 | 2 Samuel 4,     |                 |                 |
+|                 | Judges          |                 |                 |
+|                 | 20:9)</li>      |                 |                 |
+|                 | <li>2004-07-11  |                 |                 |
+|                 | ...             |                 |                 |
+|                 | 2026            |                 |                 |
+|                 | -12-06T03:46:00 |                 |                 |
+|                 | ...             |                 |                 |
+|                 | 2030-07-07 =    |                 |                 |
+|                 | 86.209439528023 |                 |                 |
+|                 | (John 18:27,    |                 |                 |
+|                 | Acts 7,         |                 |                 |
+|                 | Deuteronomy     |                 |                 |
+|                 | 11, Numbers     |                 |                 |
+|                 | 18:32)</li>     |                 |                 |
+|                 | </ul></td>      |                 |                 |
+|                 | </tr>           |                 |                 |
+|                 | <tr>            |                 |                 |
+|                 | <td>            |                 |                 |
+|                 | 2005-01-08</td> |                 |                 |
+|                 | <td>Prince      |                 |                 |
+|                 | ninety seven    |                 |                 |
+|                 | percent.</td>   |                 |                 |
+|                 | <td>Ejaculation |                 |                 |
+|                 | while           |                 |                 |
+|                 | sleeping.</td>  |                 |                 |
+|                 | </tr>           |                 |                 |
+|                 | </tbody>        |                 |                 |
+|                 | </table>        |                 |                 |
 +-----------------+-----------------+-----------------+-----------------+
 
 ### 2026-10-01T00:38:00 Group Nigeria gained its independence on 1960-10-01, 66 years ago 2026-10-01T00:38:00 - 38 biblical years = 2026-10-01T00:38:00 - 13680 = 1989-04-18 The Unix timestamp for the start of 1989-04-18 (00:00:00 UTC) is 608860800 seconds. {#Group dated="2026-10-01T00:38:00" commentary="2026-10-01T08:26:00 Nigeria gained its independence on 1960-10-01, 66 years ago"}
