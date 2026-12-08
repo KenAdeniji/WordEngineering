@@ -1560,6 +1560,9 @@ Web Site
     Link
 	
 2026-12-07	www.sean.co.uk/a/javascriptgames/index.shtm	My name is Sean McManus and I'm a writer based in the UK, specialising in technology and business-to-business. I began my career as a journalist on transport technology magazines. Today, I work as a freelance copywriter, freelance journalist and book author, covering a wide range of technologies. I've written for BBC News Online, Dorling Kindersley, For Dummies and many more leading publishers.	United Kingdom (UK)	NULL	NULL	NULL	NULL	NULL	2025-10-20 22:14:20.0000000	71874	NULL	NULL	
+
+2026-12-08	http://apnews.com/article/aoc-ocasiocortez-senate-2028-president-schumer-38c620e3152b1262881c81419fa258f6?utm_source=firefox-newtab-en-us
+
 2026-09-22T09:42:00
     info@fidelitybank.ng,
 	trueserve@fidelitybank.ng,
