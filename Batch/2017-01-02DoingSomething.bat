@@ -189,7 +189,7 @@ DBCC CHECKIDENT ('URI..UriPolitics', RESEED, 35);
 DBCC CHECKIDENT ('URI..UriTechnology', RESEED, 2);
 DBCC CHECKIDENT ('URI..UriWordEngineering', RESEED, 73197);
 
-DBCC CHECKIDENT ('WordEngineering..ActToGod', RESEED, 4139);
+DBCC CHECKIDENT ('WordEngineering..ActToGod', RESEED, 4149);
 DBCC CHECKIDENT ('WordEngineering..APass', RESEED, 10541);
 DBCC CHECKIDENT ('WordEngineering..CaseBasedReasoning', RESEED, 164587);
 DBCC CHECKIDENT ('WordEngineering..ClassAssociates', RESEED, 22952);
@@ -1491,6 +1491,75 @@ Other e-mail	sales@quarrio.com
 Website	http://www.craigslist.org/view/d/emeryville-sr-software-engineer/uLb6YtkGq9WaXyFuSpZyN
 2026-12-06T06:50:00 You must become ... adequate use ... of yourself. Genesis 22. Akedah. The Binding of Isaac.
 
+2026-12-07	karaszi.com/large-transaction-log-file	NULL	Transaction Log File, Microsoft SQL Server	NULL	NULL	NULL	69	NULL	2026-07-29 16:20:05.8800000	73141	NULL	NULL
+2026-12-07	google.com/books/edition/Beginning_JavaScript_Syntax/pyRaEQAAQBAJ?hl=en&gbpv=0	Beginning JavaScript Syntax Understanding Syntactical Rules and Structures for Better JavaScript Programming by Sonu Kapoor ISBN: 9798868814600 Page count: 469 Published: April 29, 2025 Format: ebook Publisher: Apress Language: English Author: Sonu Kapoor Sonu Kapoor is a seasoned web developer, technical writer, and recognized expert in JavaScript and Angular. He is a Google Developer Expert (GDE) in Angular, a Microsoft MVP in Developer Technologies, and a member of the exclusive Angular Collaborators program. Previously, he was a Microsoft MVP in ASP.NET for six consecutive years. Sonu actively contributes to the web development community through his articles, international conference talks, and technical podcasts. With a passion for teaching and simplifying complex topics, he has helped countless developers master modern web technologies. This book is a practical and beginner-friendly guide that focuses exclusively on the syntax of JavaScript, the most widely-used programming language for web development today. Designed to be a clear and accessible introduction for new learners, this book will teach you the essential syntax rules and constructs of JavaScript in a structured, easy-to-understand format.  With the explosive growth of web applications and the continued dominance of JavaScript in frameworks like Angular, React, and Node.js, learning JavaScript has never been more relevant. For those starting out in web development, this book will provide the essential foundation needed to build more advanced skills. While other beginner guides may try to cover too much too quickly, this book deliberately focuses on core syntax, so you build a solid understanding from the ground up.  Understanding syntax is the first step toward becoming a proficient programmer. JavaScript, in particular, is a flexible yet quirky language with its own unique syntax and conventions. For beginners, this can be overwhelming, but this book demystifies the language’s structure and explains how to use JavaScript's syntax to write effective and efficient code. Mastery of syntax is critical for writing clean, readable code, and for avoiding common programming errors.  The book covers a range of foundational topics, from understanding basic syntax elements like variables, operators, and data types, to mastering control flow with conditionals and loops, and working with more complex structures like functions, objects, and arrays. It also introduces the modern ES6+ syntax features that are now standard in most JavaScript projects, such as arrow functions, destructuring, and template literals.  By the end of this book, you will not only have a strong grasp of JavaScript’s syntax, but also the confidence to write, debug, and maintain your own JavaScript code effectively. Whether you’re an aspiring developer or someone looking to solidify their understanding of JavaScript’s building blocks, this book will serve as a valuable resource in your journey.  You Will Learn: How to use JavaScript’s core syntax elements, including variables, data types, operators, control flow (conditionals and loops), and functions. Techniques to debug common JavaScript errors and write clean, readable code How to use key ES6+ syntax features such as arrow functions, template literals, destructuring assignments, and the spread/rest operators How to manipulate the DOM, handle user interactions, and manage data  This book is for:  Web developers, students, or professionals transitioning into the tech industry Source: Publisher	NULL	NULL	sonukapoor.com	Sonu Kapoor	NULL	NULL	2025-11-29 22:48:32.0000000	71928	NULL	NULL
+
+2026-12-07	cbsnews.com/news/nvidia-secret-agreement-china-jensen-huang/?utm_source=firefox-newtab-en-us
+
+Fw: MICHAEL A. AJAYI, DDS
+Daniel Adenijidaniel_adeniji@hotmail.com
+
+From: Daniel Adeniji daniel_adeniji@hotmail.com
+Sent: Monday, March 14, 2022 9:20 AM
+Subject: Fw: MICHAEL A. AJAYI, DDS
+ 
+
+From: Daniel Adeniji daniel_adeniji@hotmail.com
+Sent: Monday, March 14, 2022 6:53 AM
+Subject: Re: MICHAEL A. AJAYI, DDS
+ 
+
+P.S. Added his cell phone number.
+
+MICHAEL A. AJAYI, DDS
+
+Address
+
+    El Sobrante Oral Surgery
+    3980 San Pablo Dam Road, Suite 102
+    El Sobrante, CA 94803
+
+
+Phone Number
+
+    Work Phone:- 510-222-2163
+    Cell Phone:-    510-685-4482
+    Fax:-                510-222-2169
+
+
+Web Site
+
+
+    https://www.elsobranteoralsurgery.com/
+    Link
+
+
+From: Daniel Adeniji daniel_adeniji@hotmail.com
+Sent: Monday, March 14, 2022 6:50 AM
+Subject: MICHAEL A. AJAYI, DDS
+ 
+MICHAEL A. AJAYI, DDS
+
+Address
+
+    El Sobrante Oral Surgery
+    3980 San Pablo Dam Road, Suite 102
+    El Sobrante, CA 94803
+
+
+Phone Number
+
+    Phone:- 510-222-2163
+    Fax:- 510-222-2169
+
+
+Web Site
+
+
+    https://www.elsobranteoralsurgery.com/
+    Link
+	
+2026-12-07	www.sean.co.uk/a/javascriptgames/index.shtm	My name is Sean McManus and I'm a writer based in the UK, specialising in technology and business-to-business. I began my career as a journalist on transport technology magazines. Today, I work as a freelance copywriter, freelance journalist and book author, covering a wide range of technologies. I've written for BBC News Online, Dorling Kindersley, For Dummies and many more leading publishers.	United Kingdom (UK)	NULL	NULL	NULL	NULL	NULL	2025-10-20 22:14:20.0000000	71874	NULL	NULL	
 2026-09-22T09:42:00
     info@fidelitybank.ng,
 	trueserve@fidelitybank.ng,
