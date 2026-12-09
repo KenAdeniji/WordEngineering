@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html>
+	<!--
+		2026-12-08	http://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/find
+		2026-12-08T20:13:00	http://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/datalist
+		2026-12-08T20:38:00	http://stackoverflow.com/questions/18238173/javascript-loop-through-json-array
+	-->	
+	<head>	
+		<meta charset="UTF-8"/>
+		<meta name="description" content="Ninety percent of ... them have ... work doing. A red colored bicycle, and a black colored bicycle slightly to the south-east."/>
+		<meta name="keywords" content="Interpret, sign, 90%, ninety percent, red, black, bicycle"/>
+		<meta name="robots" content="index, nofollow"/>
+		<meta name="author" content='Kehinde "Ken" Adewumi Adeniji'/>
+		<title>90%, red, black, bicycle</title>
+		<link rel="shortcut icon" href="http://kenadeniji.github.io/Github/ephraim.jpg"/>
+	</head>
+	<body>
+		<div align="center">
+			<label for="interpretSignInput">Choose an interpret sign:</label>
+			<input list="interpretSignDataList" id="interpretSignInput" name="interpretSignInput">
+			<datalist id="interpretSignDataList"></datalist>
+			<br/>
+			<input type="submit" id="submitQuery">	
+			<div id="resultSet"></div>	
+		</div>	
+		<script>
+			var		isPostBack = false;
+
+			const	interpretSignInputElement = document.getElementById("interpretSignInput");
+			const	interpretSignDataListElement = document.getElementById("interpretSignDataList");
+			
+			const 	submitQueryElement = document.getElementById("submitQuery");
+			
+			const 	resultSetElement = document.getElementById("resultSet");
+
+			function pageLoad()
+			{
+				if (isPostBack === false)
+				{
+					buildDatalist(interpretSignDataListElement);
+					interpretSignInputElement.value = interpretSignJSONArray[0].question;
+					querySubmit();
+					isPostBack = true;
+				}
+			}
+
+			function querySubmit()
+			{
+				resultSetElement.innerHTML = "";
+				resultSetElement.innerHTML = interpretSignJSONArray.find(({ question }) => question === interpretSignInputElement.value).answer;
+			}
+			
+			function buildDatalist(dataListID)
+			{
+				interpretSignJSONArray.forEach
+				(
+					function(questionAndAnswer)
+					{
+						var option = document.createElement("option");
+						option.value = questionAndAnswer.question;
+						dataListID.appendChild(option);
+					}
+				);
+			}
+			
+			window.addEventListener("load", pageLoad, false);
+			
+			submitQueryElement.addEventListener("click", querySubmit, false);
+			
+			var body = document.getElementsByTagName("body")[0];
+			body.onkeydown = function (e) 
+			{
+				if (e.keyCode === 13) {  //enter key code
+					querySubmit();
+				}
+			}
+			
+			const interpretSignJSONArray = [
+				{ 
+					question: "2004-07-11 The financial stock market has made a concerted effort to keep the British pound from rising beyond forty-five percent 45%",
+					answer: "Unix epoch timestamp for 2004-07-11T00:00:00 UTC is 1089504000 (in seconds), or 1089504000000 (in milliseconds)."
+				},
+				{ 
+					question: "2005-01-08 Prince ninety seven percent. Ejaculation while sleeping.",
+					answer: "Unix epoch timestamp for 2005-01-08T00:00:00 UTC is 1105142400 (in seconds), or 1105142400000 (in milliseconds)."
+				},
+				{ 
+					question: "2026-12-08T06:29:00 Ninety percent of ... them have ... work doing.",
+					answer: "Unix epoch timestamp for 2005-01-08T00:00:00 UTC is 1796688000 (in seconds), or 1796688000000 (in milliseconds)."
+				},
+			];		
+		</script>		
+	</body>
+</html>
