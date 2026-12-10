@@ -1564,6 +1564,8 @@ Web Site
 2026-12-08	http://apnews.com/article/aoc-ocasiocortez-senate-2028-president-schumer-38c620e3152b1262881c81419fa258f6?utm_source=firefox-newtab-en-us
 2026-12-08	microformats.github.io/microformats-parser	Base URL: http://www.example.com HTML: <a class="h-card" href="/" rel="me">Jimmy</a>	MicroFormat parser	NULL	MicroFormats.org	NULL	NULL	NULL	2025-09-12 10:32:56.0000000	71778	NULL	NULL
 
+2026-12-09	http://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027?utm_source=firefox-newtab-en-us
+
 2026-09-22T09:42:00
     info@fidelitybank.ng,
 	trueserve@fidelitybank.ng,
