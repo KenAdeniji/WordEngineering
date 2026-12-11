@@ -4,6 +4,12 @@
     2026-09-15  http://stackoverflow.com/questions/17493307/creating-set-of-objects-of-user-defined-class-in-python
         bibleBooks = set([BibleBook(1, "Genesis")])
         print(BibleBook(1, "Genesis") in bibleBooks)
+    2026-12-11  
+        http://colab.research.google.com
+        New notebook
+        Rename notebook
+        Save on GitHub
+        http://colab.research.google.com/github/KenAdeniji/Github/blob/master/BibleBook.ipynb
 """
 # Source - https://stackoverflow.com/a/17493442
 # Posted by Martijn Pieters, modified by community. See post 'Timeline' for change history

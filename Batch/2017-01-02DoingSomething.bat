@@ -191,7 +191,7 @@ DBCC CHECKIDENT ('URI..UriWordEngineering', RESEED, 73197);
 
 DBCC CHECKIDENT ('WordEngineering..ActToGod', RESEED, 4149);
 DBCC CHECKIDENT ('WordEngineering..APass', RESEED, 10541);
-DBCC CHECKIDENT ('WordEngineering..CaseBasedReasoning', RESEED, 164587);
+DBCC CHECKIDENT ('WordEngineering..CaseBasedReasoning', RESEED, 164949);
 DBCC CHECKIDENT ('WordEngineering..ClassAssociates', RESEED, 22952);
 DBCC CHECKIDENT ('WordEngineering..Contact', RESEED, 19210);
 DBCC CHECKIDENT ('WordEngineering..ContactEmail', RESEED, 4216);
@@ -1566,18 +1566,6 @@ Web Site
 
 2026-12-09	http://www.theverge.com/entertainment/1052757/vevo-shutting-down-2027?utm_source=firefox-newtab-en-us
 
-2026-09-22T09:42:00
-    info@fidelitybank.ng,
-	trueserve@fidelitybank.ng,
-    contactcbn@cbn.gov.ng,
-	
-    cpd@cbn.gov.ng,
-    ethicsoffice@cbn.gov.ng,
-    anticorruptionunit@cbn.gov.ng,
-    whistleblowing@cbn.gov.ng,
-    Makan.Talayeh@acgov.org,
-    Maureen.Orphanos@acgov.org,
-    police-records@lists.stanford.edu,
-    police@stanford.edu
+2026-12-11	http://github.com/KenAdeniji/Github/blob/master/BibleBook.ipynb
 
 :Exit
