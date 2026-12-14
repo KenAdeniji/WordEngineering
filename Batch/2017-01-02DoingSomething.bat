@@ -1568,4 +1568,8 @@ Web Site
 
 2026-12-11	http://github.com/KenAdeniji/Github/blob/master/BibleBook.ipynb
 
+2026-12-12	http://apnews.com/article/oldest-person-ethel-caterham-dies-21cbdbb8165cd2b84b695c26b9c7076b?utm_source=firefox-newtab-en-us
+
+2026-12-12	http://apnews.com/article/boston-marathon-bombing-dzhokhar-tsarnaev-appeal-620b28e9811215c24edc87e9596e0e64?utm_source=firefox-newtab-en-us
+
 :Exit
