@@ -3857,6 +3857,17 @@ over a maximum of 30 hops:
 Trace complete.
 ```
 
+> ### 2026-12-16T22:03:00 Designing databases for performance {#DesigningDatabasesForPerformance dated="2026-12-16T22:03:00"}
+>
+> 1.  2026-12-17T13:04:00 For the HisWord table, the surrogate identity
+>     column, HisWordID column, is a later substitute as the primary key
+>     for the natural primary key, the literal Word column. The
+>     advantages of this choice include numbers take less storage space,
+>     and are faster to process than strings. Its disadvantages include
+>     the popularity of the Word column as the 1st choice for searches.
+
+(Baya Pavliashvili, July 2007)
+
 ### 2026-12-14T08:31:00 Will look at \... [his impact](https://kenadeniji.github.io/Github/2026-07-24T1910AlphabetSequenceStub.html?word=his%20impact){dated="2026-12-14T08:31:00" location="Between the bed to the west, and the bookshelves to the east. I was rubbing body lotion." interpret="I said, will look at. The spirit said, his impact. I completed by saying, on the word." url="nytimes.com/2026/12/13/business/china-us-rare-earths.html?utm_source=firefox-newtab-en-us"} \... on the word. Between the bed to the west, and the bookshelves to the east. I was rubbing body lotion. I said, will look at \... The spirit said, his impact \... I completed the sentence by saying, on the word. {#HisImpact dated="2026-12-14T08:31:00"}
 
 1.  2026-12-14T08:31:00 Standardized on the English alphabet and the
@@ -15346,7 +15357,7 @@ WordEngineering
     <http://designingforanalytics.com/resources/the-definition-of-data-product>]{#bibliographyBrianTO'Neill20240101}
 94. [Designing databases for performance Baya Pavliashvili,
     <baya@bayasqlconsulting.com> (2007-07); W3C web page; Available from
-    <http://media.techtarget.com/searchSQLServer/downloads/sqlserver_ezine_chapter5.pdf>]{#bibliographyBayaPavliashvili20240101}
+    <http://media.techtarget.com/searchSQLServer/downloads/sqlserver_ezine_chapter5.pdf>]{#bibliographyBayaPavliashvili_200707}
 95. [Dmitry Pilugin\'s Notes Dmitry Pilugin; W3C web page; Available
     from <http://www.queryprocessor.com>]{#bibliographyDmitryPilugin}
 96. [How To Write A Dissertation or Bedtime Reading For People Who Do
