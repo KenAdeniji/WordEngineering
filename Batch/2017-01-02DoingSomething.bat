@@ -1574,4 +1574,10 @@ Web Site
 
 2026-12-17T11:54:00 http://www.nbcnews.com/politics/congress/house-votes-override-trumps-veto-epstein-files-enforcement-bill-rcna615136?utm_source=firefox-newtab-en-us
 
+2026-12-17T18:26:00 http://abcnews.com/US/arkansas-supreme-court-chief-justice-suspended-amid-bar/story?id=139020642&utm_source=firefox-newtab-en-us
+
+2026-12-18T12:54:00 ... 2026-12-18T13:12:00 Please do not send me any more spam e-mail, unsubscribe.
+
+2026-12-18T12:54:00 ... 2026-12-18T13:15:00 Please do not send me any more spam e-mail, unsubscribe. mailto:NAMCRM@page.com,datacompliance@page.com
+
 :Exit
