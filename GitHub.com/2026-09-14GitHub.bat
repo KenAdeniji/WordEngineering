@@ -169,3 +169,5 @@ git add "IIS/WordEngineering/2018-05-03Correspondence/2026-12-16Autefeh Sedighi,
 git add "IIS/WordEngineering/2018-05-03Correspondence/2026-12-18T1400Makan.Talayeh@acgov.org_-_Please communicate ... e-mail.txt"
 
 git add "IIS/WordEngineering/2018-05-03Correspondence/2026-12-19You assist me ... in proving me.txt"
+
+git add "IIS/WordEngineering/2018-05-03Correspondence/2026-12-19T2206Manning Publications Co._-_Manuscript Reviews_-_kiri@manning.com.txt"
