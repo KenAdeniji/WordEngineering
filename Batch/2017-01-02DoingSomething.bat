@@ -1581,4 +1581,10 @@ Web Site
 2026-12-18T12:54:00 ... 2026-12-18T13:15:00 Please do not send me any more spam e-mail, unsubscribe. mailto:NAMCRM@page.com,datacompliance@page.com
 
 2026-12-18T18:45:00 Internet access error on both the HolySpirit and Ife computers.
+
+2026-12-20T16:35:00	http://content.marketingsherpa.com/heap/realtp/1a.pdf
+	The Definitive Guide to SQL Server Performance by Don Jones
+
+2026-12-20T16:34:00 telephone timestamp blank message recording.	
+
 :Exit
