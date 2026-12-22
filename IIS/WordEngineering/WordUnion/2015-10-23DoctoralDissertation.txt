@@ -12002,6 +12002,25 @@ optimization (SEO).
 
 (Unified Modeling Language)
 
+#### 2026-12-22T12:33:00 [What did He relate to \... as His type](https://kenadeniji.github.io/Github/2026-07-24T1910AlphabetSequenceStub.html?word=What%20did%20He%20relate%20to%20...%20as%20His%20type%3F){dated="2026-12-22T12:33:00" interpret="2026-12-22T12:33:00 Change clothes from blue longsleeve shirt Columbia SportWear Company made in Indonesia XL, and trousers Soybu made in Vietnam. 2026-12-22T13:13:00 Genesis 6:3." scripturereference="Genesis 6:3" url="omg.org/uml"} ( Genesis 6:3 )? {#WhatDidHeRelateToAsHisType dated="2026-12-22T12:33:00"}
+
+#### Conformance {#UnifiedModelingLanguage(UML)Conformance dated="2026-12-22T14:10:00"}
+
+##### Abstract syntax conformance {#UnifiedModelingLanguage(UML)AbstractSyntaxConformance dated="2026-12-22T14:11:00"}
+
+2026-12-22T14:22:00 A tool must facilitate the creation of a UML
+metamodel which consists of structures and rules. For example, a class
+model must support the specification of a class name, properties, and
+related cardinalities.\
+2026-12-22T14:30:00 How does this \... differ from an entity relation
+diagram? The entity relation diagram is for relational databases, and
+the class model is for object databases. A database reverse-engineering
+tool supports database schema reading, but a class model is
+interpretable from object-oriented classes. Relational database vendors
+agree on database definition language (DDL) schema of tables, columns,
+constraints, and relationships; but there is no standard language for
+defining classes.
+
 #### Common Structure {#UnifiedModelingLanguage(UML)CommonStructure dated="2023-03-11T13:13:00"}
 
 UML composes elements and relationships as in its predecessor
