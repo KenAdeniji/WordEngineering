@@ -247,4 +247,12 @@ http://KenAdeniji.WordPress.com/2015/12/06/2015-10-23doctoraldissertation
 http://KenAdeniji.WordPress.com/2019/10/14/2019-10-05artifactdescription
 http://KenAdeniji.WordPress.com
 
+2026-12-22T16:14:00
+http://abcnews.com/Sports/wireStory/annabel-bowlen-wife-late-broncos-owner-pat-bowlen-139130639?utm_source=firefox-newtab-en-us
+Entity Framework
+Entity first
+2026-12-22T16:17:00 Sheila Melow and Jennifer Melow 
+Charaoke. 33185 Lake Champlain Street (along with neighboring Lake Champlain Court) is a residential street in North Fremont, CA 94555, near Ardenwood—about an 11-minute drive (or ~49-minute walk) from the Ardenwood area.
+At the intersection of Fremont Boulevard and Enea Court, eastward.
+
 :Exit
