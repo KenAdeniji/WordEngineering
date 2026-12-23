@@ -12006,12 +12006,8 @@ optimization (SEO).
 
 #### Conformance {#UnifiedModelingLanguage(UML)Conformance dated="2026-12-22T14:10:00"}
 
-##### Abstract syntax conformance {#UnifiedModelingLanguage(UML)AbstractSyntaxConformance dated="2026-12-22T14:11:00"}
-
-2026-12-22T14:22:00 A tool must facilitate the creation of a UML
-metamodel which consists of structures and rules. For example, a class
-model must support the specification of a class name, properties, and
-related cardinalities.\
+2026-12-22T14:22:00 For example, a class model must support the
+specification of a class name, properties, and related cardinalities.\
 2026-12-22T14:30:00 How does this \... differ from an entity
 relationship diagram (ERD)?\
 2026-12-22T22:38:00 [Information
@@ -12049,6 +12045,43 @@ Fremont, California (CA) 94555, and we passed eastward the intersection
 of Fremont Boulevard and Enea Court, I thought of Entity Framework, Data
 First versus (VS) Code First \... word first versus (VS) code first,
 date computation tables, dates versus (VS) result first.
+
+#### Semantics of UML {#UnifiedModelingLanguage(UML)SemanticsOfUML dated="2026-12-23T08:40:00"}
+
+For example, at Daigaku Honyaku Center (DHC), the author migrated a
+clean-room implementation from OMatePro, a FoxPro fifth-generation
+programming language (5GL) application, to Microsoft C# ASP.NET. The
+initial task of the author was to allow the customer service operators
+to fill out a customer identification query, and list the top 2000
+customers that meet the conditions specified, facilitate the update and
+maintenance of customer information, and proceed to sales conversion.
+
+1.  Classifiers: The Cust table and its columns are the focus.
+2.  Events: Observe changes of values to a set of columns.
+3.  Behaviors: The customer search will trigger when the value of a
+    combination of each set of filtered columns changes.
+
+##### Stable and Transient Behavioral Semantics {#UnifiedModelingLanguage(UML)StableAndTransientBehavioralSemantics dated="2026-12-23T14:05:00"}
+
+###### Operation behaviors {#UnifiedModelingLanguage(UML)OperationBehaviors dated="2026-12-23T14:07:00"}
+
+1.  The REST (Representational State Transfer) HTTP method to map
+    actions for GET (read) for the customer static class method is to
+    read all the records with distinguished columns which meet a user
+    criterion into the user-interface for the customers query and list.
+2.  The customer get instance class method will select modifiable
+    columns for a particular customer.
+3.  The customer post (create) instance class method should support a
+    customer insert. The author did not implement this functionality.
+4.  The customer PUT (replace/upsert) instance class method should
+    support a customer update.
+5.  The customer PATCH (partial update) instance class method should
+    only support write changes when keeping tracking of intent to alter.
+    The Microsoft C# table events detect value changes (ColumnChanged &
+    ColumnChanging).
+6.  The customer DELETE (remove) instance class method is not
+    operational. The active toggle bit. Suffice as a settable column for
+    expiries.
 
 #### Common Structure {#UnifiedModelingLanguage(UML)CommonStructure dated="2023-03-11T13:13:00"}
 
