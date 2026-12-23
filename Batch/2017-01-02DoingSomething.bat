@@ -255,4 +255,7 @@ Entity first
 Charaoke. 33185 Lake Champlain Street (along with neighboring Lake Champlain Court) is a residential street in North Fremont, CA 94555, near Ardenwood—about an 11-minute drive (or ~49-minute walk) from the Ardenwood area.
 At the intersection of Fremont Boulevard and Enea Court, eastward.
 
+2026-12-22T19:10:00
+http://www.rollingstone.com/tv-movies/tv-movie-news/clint-eastwood-dead-obituary-1234810421/
+
 :Exit
