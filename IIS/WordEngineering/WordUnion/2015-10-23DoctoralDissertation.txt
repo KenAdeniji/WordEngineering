@@ -12008,6 +12008,27 @@ optimization (SEO).
 
 ##### Abstract syntax conformance {#UnifiedModelingLanguage(UML)AbstractSyntaxConformance dated="2026-12-22T14:11:00"}
 
+2026-12-22T14:22:00 A tool must facilitate the creation of a UML
+metamodel which consists of structures and rules. For example, a class
+model must support the specification of a class name, properties, and
+related cardinalities.\
+2026-12-22T14:30:00 How does this \... differ from an entity
+relationship diagram (ERD)?\
+2026-12-22T22:38:00 [Information
+schema](http://en.wikipedia.org/wiki/Information_schema){dated="2026-12-22T22:38:00"}\
+2026-12-22T22:48:00
+[JSDoc](http://en.wikipedia.org/wiki/JSDoc){dated="2026-12-22T22:48:00"}\
+The entity relationship diagram is for relational databases, and the
+class model is for object-orientation. A database reverse-engineering
+tool supports database schema reading, but a class model is
+interpretable from object-oriented classes.\
+Relational database vendors agree on the database definition language
+(DDL) schema of tables, columns, constraints, and relationships; but
+there is no compatibility between programming languages for defining
+classes.\
+2026-12-22T21:52:00 Programming languages differ \... in their
+definition of classes \... in how they define classes.
+
 2026-12-22T02:15:00 At my job, I have completed metadata which may lead
 to object-oriented technology. Tajudeen Afolabi Adeola requested that,
 prior to me joining another company, I should let him drive me to his
@@ -12022,18 +12043,6 @@ biblical months, 8 days) (13 years, 2 months, 4 weeks, 1 day)\
 2022-01-22 Since the e-jobs will soon be over. 2022-01-22 \...
 2026-12-22T02:15:00 = 1795 days (4 biblical years, 11 biblical months,
 25 days) (4 years, 11 months)\
-2026-12-22T14:22:00 A tool must facilitate the creation of a UML
-metamodel which consists of structures and rules. For example, a class
-model must support the specification of a class name, properties, and
-related cardinalities.\
-2026-12-22T14:30:00 How does this \... differ from an entity relation
-diagram? The entity relation diagram is for relational databases, and
-the class model is for object-orientation. A database
-reverse-engineering tool supports database schema reading, but a class
-model is interpretable from object-oriented classes. Relational database
-vendors agree on database definition language (DDL) schema of tables,
-columns, constraints, and relationships; but there is no standard
-language for defining classes.\
 2026-12-22T11:13:00 When Sheila Melow and Jennifer Melow of Albertsons
 Lucky, Charter Square, drove me home from 33185 Lake Champlain Street,
 Fremont, California (CA) 94555, and we passed eastward the intersection
