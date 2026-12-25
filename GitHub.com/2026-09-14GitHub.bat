@@ -173,3 +173,7 @@ git add "IIS/WordEngineering/2018-05-03Correspondence/2026-12-19You assist me ..
 git add "IIS/WordEngineering/2018-05-03Correspondence/2026-12-19T2206Manning Publications Co._-_Manuscript Reviews_-_kiri@manning.com.txt"
 
 git add "IIS/WordEngineering/2018-05-03Correspondence/2026-12-21T0703Broccoli. In the fridge.txt"
+
+git add SQLScript/2026-12-22Vocation.sql
+git add SQLScript/2026-12-24NumberOrder.html
+git add SQLScript/2026-12-24NumberOrder.sql

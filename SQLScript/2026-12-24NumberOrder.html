@@ -1,0 +1,91 @@
+﻿<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse;">
+	<caption>Model ... explain <a href="http://soundcloud.com/6640/66-40-c4543_chuck-missler-romans-10_1-15-43">http://soundcloud.com/6640/66-40-c4543_chuck-missler-romans-10_1-15-43</a> </caption>
+	<thead>
+		<tr><th>NumberOrderID</th><th>Dated</th><th>ScriptureReference</th><th>Referrer</th><th>SacredText</th></tr>
+	</thead>
+	<tbody>
+		<tr><td>1</td><td>2026-12-24T21:59:11.737</td><td>Matthew 3:5</td><td/><td/></tr>
+		<tr><td>2</td><td>2026-12-24T22:07:13.277</td><td>Matthew 3:10</td><td>Matthew 3:10-12</td><td/></tr>
+		<tr><td>3</td><td>2026-12-24T22:14:29.920</td><td>Matthew 4:11</td><td>Luke 4:13</td><td>For a season</td></tr>
+		<tr><td>4</td><td>2026-12-24T22:22:15.483</td><td>Matthew 3:2</td><td>Matthew 4:17</td><td>Repent</td></tr>
+		<tr><td>5</td><td>2026-12-24T22:41:25.457</td><td>Matthew 4:18</td><td>Matthew 4:18-22</td><td/></tr>
+		<tr><td>6</td><td>2026-12-24T22:53:12.997</td><td>Matthew 4:25</td><td>Deuteronomy 3:25, Joshua 3:17, Matthew 4:15, John 10:40</td><td>Beyond Jordan</td></tr>
+	</tbody>
+</table>
+
+<pre><code>
+CREATE TABLE [dbo].[NumberOrder](
+	[NumberOrderID] [int] IDENTITY(1,1) NOT NULL,
+	[Dated] [datetime] NOT NULL,
+	[ScriptureReference] [varchar](30) NOT NULL,
+	[Referrer] [varchar](255) NULL,
+	[SacredText] [varchar](255) NULL,
+	[Location] [varchar](255) NULL,
+	[Actor] [varchar](255) NULL,
+	[Commentary] [varchar](max) NULL,
+	[CaseBasedReasoning] [varchar](max) NULL,
+CONSTRAINT [PK_NumberOrder] PRIMARY KEY CLUSTERED 
+(
+	[NumberOrderID] ASC
+)WITH (PAD_INDEX = OFF, STATISTICS_NORECOMPUTE = OFF, IGNORE_DUP_KEY = OFF, ALLOW_ROW_LOCKS = ON, ALLOW_PAGE_LOCKS = ON, OPTIMIZE_FOR_SEQUENTIAL_KEY = OFF) ON [PRIMARY]
+) ON [PRIMARY] TEXTIMAGE_ON [PRIMARY]
+GO
+
+ALTER TABLE [dbo].[NumberOrder] ADD  CONSTRAINT [DF_NumberOrder_Dated]  DEFAULT (getdate()) FOR [Dated]
+GO
+</code></pre>
+
+<pre><code>
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 3:5', NULL, NULL)
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 3:10', 'Matthew 3:10-12', NULL)
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 4:11', 'Luke 4:13', 'For a season')
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 3:2', 'Matthew 4:17', 'Repent')
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 4:18', 'Matthew 4:18-22', NULL)
+INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 4:25', 'Deuteronomy 3:25, Joshua 3:17, Matthew 4:15, John 10:40', 'Beyond Jordan')
+</code></pre>
+
+<pre><code>
+DECLARE @HTML NVARCHAR(MAX);
+
+SET @HTML = 
+    N'<table border="1" cellpadding="5" cellspacing="0" style="border-collapse: collapse;">' +
+    N'<caption>Model ... explain <a href="http://soundcloud.com/6640/66-40-c4543_chuck-missler-romans-10_1-15-43">http://soundcloud.com/6640/66-40-c4543_chuck-missler-romans-10_1-15-43</a> </caption>' +
+    N'<thead><tr>' +
+    N'<th>NumberOrderID</th>' +
+    N'<th>Dated</th>' +
+    N'<th>ScriptureReference</th>' +
+    N'<th>Referrer</th>' +
+    N'<th>SacredText</th>' +
+/*
+    N'<th>Location</th>' +
+    N'<th>Actor</th>' +
+    N'<th>Commentary</th>' +
+    N'<th>CaseBasedReasoning</th>' +
+*/
+    N'</tr></thead>' +
+    N'<tbody>' +
+    ISNULL(
+        CAST((
+            SELECT 
+                NumberOrderID AS 'td', '',
+                Dated   AS 'td', '',
+                ISNULL(ScriptureReference, '') AS 'td', '',
+                ISNULL(Referrer, '') AS 'td', '',
+                ISNULL(SacredText, '') AS 'td', ''
+/*
+                Location AS 'td', '',
+                Actor AS 'td', '',
+                Commentary AS 'td', '',
+                CaseBasedReasoning AS 'td'
+*/
+            FROM NumberOrder
+            ORDER BY NumberOrderID
+            FOR XML PATH('tr'), TYPE
+        ) AS NVARCHAR(MAX)), 
+    N'') +
+    N'</tbody></table>';
+
+SELECT @HTML AS HtmlTable;
+</code></pre>
+
+<script type="text/javascript" src="https://av1611.com/verseclick/verseclick.js"></script>
