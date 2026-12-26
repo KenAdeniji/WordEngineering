@@ -28,6 +28,7 @@ GO
 ALTER TABLE [dbo].[NumberOrder] ADD  CONSTRAINT [DF_NumberOrder_Dated]  DEFAULT (getdate()) FOR [Dated]
 GO
 
+/*
 INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 3:5', NULL, NULL)
 INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 3:10', 'Matthew 3:10-12', NULL)
 INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 4:11', 'Luke 4:13', 'For a season')
@@ -35,6 +36,7 @@ INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matth
 INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 4:18', 'Matthew 4:18-22', NULL)
 INSERT INTO NumberOrder (ScriptureReference, Referrer, SacredText) VALUES('Matthew 4:25', 'Deuteronomy 3:25, Joshua 3:17, Matthew 4:15, John 10:40', 'Beyond Jordan')
 GO
+*/
 
 DECLARE @HTML NVARCHAR(MAX);
 
