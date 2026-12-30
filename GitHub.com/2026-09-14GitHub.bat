@@ -179,4 +179,5 @@ git add SQLScript/2026-12-24NumberOrder.html
 git add SQLScript/2026-12-24NumberOrder.sql
 
 git add "IIS/WordEngineering/2004-11-10www.JesusInTheLamb.com_-_WalkingInTheLambYouShallFollowMe/2026-12-29T1543samuelsuspto.legal@gmail.com_-_David Parker Phone (571) 771-8530.txt"
-        
+
+git add "IIS/WordEngineering/2004-11-10www.JesusInTheLamb.com_-_WalkingInTheLambYouShallFollowMe/"
