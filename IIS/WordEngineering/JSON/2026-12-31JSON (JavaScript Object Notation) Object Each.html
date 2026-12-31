@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html>
+	<!--
+		2026-12-31T06:32:00 Created. http://youmightnotneedjquery.com/#object_each
+	-->	
+	<head>
+		<title>Object Each</title>
+		<meta charset="UTF-8"/>
+		<meta name="description" content="Object Each"/>
+		<meta name="keyword" content="Object Each"/>
+		<meta name="robots" content="index, follow"/>
+		<meta name="author" content="Ken Adeniji"/>
+		<style>
+			html, body
+			{
+			  height: 100%;
+			  width: 100%;
+			  background-color: lightblue;
+			  color: white;
+			}
+			
+			textarea, #resultSet
+			{ 
+				height: 45vh;
+				width: 95vw;
+			}
+		</style>	
+	</head>
+	<body>
+		<div>
+			<form method="post" id="formed" action="javascript:void(0);">
+				<div align="center">
+					<textarea id="sourceContent"></textarea>
+					<input type="submit" id="submitQuery">
+				<div>	
+			<form>	
+			<div id="resultSet" align="left"></div>
+		</div>	
+		<script>
+			var isPostBack = false;
+			
+			const 	formedElement = document.getElementById("formed");
+			const	sourceContentElement = document.getElementById("sourceContent");
+			const 	submitQueryElement = document.getElementById("submitQuery");
+			const 	resultSetElement = document.getElementById("resultSet");
+			
+			function pageLoad()
+			{
+				if (isPostBack === false)
+				{
+					const urlParams = new URLSearchParams(window.location.search);
+					var sourceContentParam = urlParams.get("sourceContent");
+					sourceContentElement.value = sourceContentParam ? 
+						sourceContentParam : 
+						JsonString;
+					querySubmit();
+					isPostBack = true;
+				}
+				else
+				{
+					querySubmit();
+				}
+ 			}
+
+			function querySubmit()
+			{
+				let stringLiteral = "";
+				for (const [key, value] of Object.entries(JSON.parse(sourceContentElement.value))) 
+				{
+					stringLiteral += `key: [${key}] value: ${value}<br/>`;
+				}
+				resultSetElement.innerHTML = stringLiteral;
+			}
+			
+			submitQueryElement.addEventListener("click", querySubmit, false);
+			
+			var body = document.getElementsByTagName("body")[0];
+			body.onkeydown = function (e) 
+			{
+				if (e.keyCode === 13) 
+				{  //enter key code
+					querySubmit();
+				}
+			}
+
+			window.addEventListener("load", pageLoad, false);
+			
+			const	SourceContent = { name: "Alice", age: 25, active: true };
+			const	JsonString = JSON.stringify(SourceContent);
+		</script>		
+	</body>
+</html>
