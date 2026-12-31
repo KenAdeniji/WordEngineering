@@ -183,3 +183,5 @@ git add "IIS/WordEngineering/2004-11-10www.JesusInTheLamb.com_-_WalkingInTheLamb
 git add "IIS/WordEngineering/2004-11-10www.JesusInTheLamb.com_-_WalkingInTheLambYouShallFollowMe/"
 
 git add "IIS/WordEngineering/2018-05-03Correspondence/2026-12-30The prince of the people that shall come (Daniel 9v24-27).txt"
+
+git add "IIS/WordEngineering/JavaScript/DocumentObjectModelDOM/2026-12-30DocumentObjectModelDOM_-_ParseHTML.html"
