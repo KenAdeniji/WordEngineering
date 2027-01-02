@@ -268,4 +268,11 @@ Chinese trail runner stripped of 100km title over missing cable
 Kelly Ng
 You must know ... what you are working with.
 
+http://youmightnotneedjquery.com/#remove
+el.remove();
+
+// multiple elements
+for (const el of document.querySelectorAll(selector)) {
+  el.remove();
+}
 :Exit
